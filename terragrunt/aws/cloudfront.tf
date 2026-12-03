@@ -47,7 +47,7 @@ resource "aws_cloudfront_distribution" "superset_docs" {
 
   viewer_certificate {
     acm_certificate_arn      = aws_acm_certificate_validation.superset_docs.certificate_arn
-    minimum_protocol_version = "TLSv1.2_2021"
+    minimum_protocol_version = "TLSv1.3_2025"
     ssl_support_method       = "sni-only"
   }
 
@@ -60,6 +60,7 @@ resource "aws_acm_certificate" "superset_docs" {
   domain_name               = var.domain
   subject_alternative_names = ["*.${var.domain}"]
   validation_method         = "DNS"
+  key_algorithm             = "RSA_2048"
 
   tags = local.common_tags
 
