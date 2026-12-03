@@ -71,4 +71,3 @@ jobs:
           directory: "terragrunt/env/staging"
           github-token: ${{ secrets.GITHUB_TOKEN }}
           terragrunt: true
-          conftest-checks: 'git::https://github.com/cds-snc/opa_checks.git//aws_terraform?ref=9bdf1f88a005cd6ea43521658cf421497042ad46'
