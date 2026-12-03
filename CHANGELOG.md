@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.8](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.7...v1.14.8) (2026-12-03)
+
+
+### Bug Fixes
+
+* require TLS 1.3 on CloudFront distrubution ([#418](https://github.com/cds-snc/cds-superset-docs/issues/418)) ([671412c](https://github.com/cds-snc/cds-superset-docs/commit/671412c2a5b265229a495526e9fd8729d14d0039))
+
 ## [1.14.7](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.6...v1.14.7) (2026-11-30)
 
 
