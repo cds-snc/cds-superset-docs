@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.9](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.8...v1.14.9) (2026-12-04)
+
+
+### Bug Fixes
+
+* **cloudfront:** use P-384 for ACM certificate key ([#420](https://github.com/cds-snc/cds-superset-docs/issues/420)) ([af2b112](https://github.com/cds-snc/cds-superset-docs/commit/af2b11224c152b786d712286d906abffcbec12b2))
+
 ## [1.14.8](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.7...v1.14.8) (2026-12-03)
 
 
