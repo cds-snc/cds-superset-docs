@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.14.10](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.9...v1.14.10) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update all patch dependencies ([#423](https://github.com/cds-snc/cds-superset-docs/issues/423)) ([793c7f2](https://github.com/cds-snc/cds-superset-docs/commit/793c7f22bd8d62feaed38bf12f51a709cb188742))
+
+
+### Miscellaneous Chores
+
+* **deps:** update all non-major github action dependencies ([#422](https://github.com/cds-snc/cds-superset-docs/issues/422)) ([f235529](https://github.com/cds-snc/cds-superset-docs/commit/f2355292c85cda8322d2611a86cddf7501b6073b))
+
 ## [1.14.9](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.8...v1.14.9) (2026-12-04)
 
 
