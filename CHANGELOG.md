@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.14.11](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.10...v1.14.11) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update all patch dependencies ([#426](https://github.com/cds-snc/cds-superset-docs/issues/426)) ([05ba844](https://github.com/cds-snc/cds-superset-docs/commit/05ba8449f58cd4c266d5472376ef4fb3a5b2b12c))
+* **deps:** update module github.com/aws/aws-sdk-go-v2 to v1.49.0 ([#427](https://github.com/cds-snc/cds-superset-docs/issues/427)) ([ee1e511](https://github.com/cds-snc/cds-superset-docs/commit/ee1e511a9c51ce39f14e935bcd127fa77f4fd9b2))
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#428](https://github.com/cds-snc/cds-superset-docs/issues/428)) ([5986721](https://github.com/cds-snc/cds-superset-docs/commit/598672154723d3de002e565c485a8792980b2351))
+* **deps:** update aws-actions/configure-aws-credentials action to v6.3.2 ([#425](https://github.com/cds-snc/cds-superset-docs/issues/425)) ([9fb7e34](https://github.com/cds-snc/cds-superset-docs/commit/9fb7e343ddd000e0bcc5b2a3c98b69b892152479))
+* **deps:** update terraform github.com/cds-snc/terraform-modules to v14 ([#430](https://github.com/cds-snc/cds-superset-docs/issues/430)) ([f455dd2](https://github.com/cds-snc/cds-superset-docs/commit/f455dd23a7e798c6f8d8b186c150cdec2a7624d4))
+
 ## [1.14.10](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.9...v1.14.10) (2026-12-07)
 
 
