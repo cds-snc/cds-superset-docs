@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.14.12](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.11...v1.14.12) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update all patch dependencies ([#432](https://github.com/cds-snc/cds-superset-docs/issues/432)) ([60bcd8c](https://github.com/cds-snc/cds-superset-docs/commit/60bcd8c906212fa65c3890e9f9d269a45aa848f0))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/ssm to v1.85.1 ([#433](https://github.com/cds-snc/cds-superset-docs/issues/433)) ([fa8fcfa](https://github.com/cds-snc/cds-superset-docs/commit/fa8fcfa3dbd703703b665ce73aef74df20c4e51b))
+
+
+### Miscellaneous Chores
+
+* **deps:** update all non-major github action dependencies ([#431](https://github.com/cds-snc/cds-superset-docs/issues/431)) ([0afb8d8](https://github.com/cds-snc/cds-superset-docs/commit/0afb8d8ccb1e47c6e6df4b3eb2d86bae68a633b6))
+
 ## [1.14.11](https://github.com/cds-snc/cds-superset-docs/compare/v1.14.10...v1.14.11) (2026-12-14)
 
 
